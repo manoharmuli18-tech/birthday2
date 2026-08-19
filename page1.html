@@ -1,0 +1,361 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Happy Birthday My Love</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+        /* =================================================
+           BODY
+        ================================================= */
+
+        body {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff9a9e,
+                    #fad0c4,
+                    #fbc2eb
+                );
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            overflow: hidden;
+
+            color: white;
+
+            position: relative;
+        }
+
+
+        /* =================================================
+           MAIN CONTAINER
+        ================================================= */
+
+        .container {
+
+            text-align: center;
+
+            padding: 30px;
+
+            width: 90%;
+
+            max-width: 700px;
+
+            position: relative;
+
+            z-index: 5;
+        }
+
+
+        /* =================================================
+           TITLE
+        ================================================= */
+
+        h1 {
+
+            font-size: 3rem;
+
+            margin-bottom: 20px;
+
+            text-shadow:
+                2px 2px 10px
+                rgba(0, 0, 0, 0.3);
+        }
+
+
+        /* =================================================
+           PARAGRAPH
+        ================================================= */
+
+        p {
+
+            font-size: 1.4rem;
+
+            margin: 20px 0;
+
+            line-height: 1.7;
+
+            color: #224f6e;
+
+            text-shadow:
+                1px 1px 5px
+                rgba(0, 0, 0, 0.4);
+        }
+
+
+        /* =================================================
+           MAIN IMAGE
+        ================================================= */
+
+        .main-img {
+
+            width: 85%;
+
+            max-width: 500px;
+
+            height: auto;
+
+            object-fit: cover;
+
+            border-radius: 20px;
+
+            border: 6px solid white;
+
+            box-shadow:
+                0 10px 25px
+                rgba(0, 0, 0, 0.3);
+        }
+
+
+        /* =================================================
+           EXISTING FLOATING STICKERS
+        ================================================= */
+
+        .sticker {
+
+            position: absolute;
+
+            width: 120px;
+
+            height: auto;
+
+            animation:
+                float 6s infinite ease-in-out;
+
+            z-index: 1;
+
+            background: transparent;
+
+            opacity: 0.95;
+
+            pointer-events: none;
+        }
+
+
+        .s1 {
+            top: 20px;
+            left: 20px;
+        }
+
+
+        .s2 {
+            top: 80px;
+            right: 30px;
+        }
+
+
+        .s3 {
+            bottom: 20px;
+            left: 50px;
+        }
+
+
+        .s4 {
+            bottom: 50px;
+            right: 50px;
+        }
+
+
+        /* =================================================
+           FLOAT ANIMATION
+        ================================================= */
+
+        @keyframes float {
+
+            0% {
+
+                transform:
+                    translateY(0px)
+                    rotate(0deg);
+            }
+
+            50% {
+
+                transform:
+                    translateY(-20px)
+                    rotate(10deg);
+            }
+
+            100% {
+
+                transform:
+                    translateY(0px)
+                    rotate(0deg);
+            }
+        }
+
+
+        /* =================================================
+           BUTTON
+        ================================================= */
+
+        .next-btn {
+
+            display: inline-block;
+
+            margin-top: 30px;
+
+            padding: 15px 35px;
+
+            background: white;
+
+            color: #ff4f81;
+
+            text-decoration: none;
+
+            border-radius: 50px;
+
+            font-size: 1.2rem;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+
+            box-shadow:
+                0 5px 15px
+                rgba(0, 0, 0, 0.2);
+        }
+
+
+        .next-btn:hover {
+
+            transform: scale(1.1);
+        }
+
+
+        /* =================================================
+           MOBILE
+        ================================================= */
+
+        @media (max-width: 768px) {
+
+            h1 {
+                font-size: 2rem;
+            }
+
+
+            p {
+                font-size: 1.1rem;
+            }
+
+
+            .main-img {
+
+                width: 95%;
+
+                max-width: 320px;
+            }
+
+
+            .sticker {
+
+                width: 90px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================================
+         EXISTING FLOATING STICKERS
+    ================================================= -->
+
+    <img
+        src="images/im3.png"
+        class="sticker s1"
+        alt=""
+    >
+
+    <img
+        src="images/im5.png"
+        class="sticker s2"
+        alt=""
+    >
+
+    <img
+        src="images/img6.png"
+        class="sticker s3"
+        alt=""
+    >
+
+    <img
+        src="images/im4.png"
+        class="sticker s4"
+        alt=""
+    >
+
+
+    <!-- =================================================
+         MAIN CONTENT
+    ================================================= -->
+
+    <div class="container">
+
+        <h1>
+            Happy Birthday Little ❤️
+        </h1>
+
+
+        <img
+            src="images/Wh.jpeg"
+            class="main-img"
+            alt="Birthday"
+        >
+
+
+        <p>
+            Today is all about celebrating your beautiful smile🫂
+        </p>
+
+    </div>
+
+
+    <!-- =================================================
+         CURSOR STICKER EFFECT
+         
+         This JavaScript creates:
+         1. Sticker following cursor
+         2. Rainbow glowing trail
+         3. Smooth movement
+         4. Sticker flipping
+    ================================================= -->
+
+    <script src="./sticker.js"></script>
+
+
+</body>
+
+</html>
+```
